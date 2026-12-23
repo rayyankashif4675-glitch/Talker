@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyTalker</string>
+    <string name="cd_character_stage">Interactive talking character</string>
+    <string name="cd_mic_button">Hold or tap to talk and repeat your voice</string>
+    <string name="cd_studio_button">Open custom character studio</string>
+    <string name="cd_wardrobe_button">Open wardrobe and outfits</string>
+    <string name="cd_language_toggle">Toggle language between Urdu and English</string>
+    <string name="cd_sound_toggle">Toggle sound effects</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "MyTalker",
+  "description": "Custom 3D and photo talking character virtual pet game with kitchen, bathroom, sleep, dress-up studio, voice repeat, and mini-games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
